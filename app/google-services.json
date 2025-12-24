@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "300524100264",
+    "firebase_url": "https://smartwaste-65edb-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "smartwaste-65edb",
+    "storage_bucket": "smartwaste-65edb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:300524100264:android:f46a8b436eea87fa39009d",
+        "android_client_info": {
+          "package_name": "com.example.smartwaste"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB3mYGiJMCGlaZENWhZDrnAIXI6z5zbLMU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
